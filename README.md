@@ -3,6 +3,9 @@
 Una lavagna bianca per diagrammi che funziona **offline**, sul tuo computer, in un unico file HTML.
 Nessuna installazione, nessun account, nessun server: i tuoi diagrammi restano tuoi.
 
+**Provalo subito online:** https://hp-ozy.github.io/blank-blackboard/
+(anche online i dati restano nel tuo browser: niente viene inviato a server)
+
 ## Scaricarlo
 
 **Opzione A — solo il file (la più semplice)**
